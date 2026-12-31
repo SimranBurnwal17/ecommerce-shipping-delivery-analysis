@@ -341,22 +341,19 @@ Product cost categories:
 Discount segmentation:
 
 - Low Discount: 1–10
-- Medium Discount: 11–20
-- High Discount: Above 20
+- Above 10: 11–65
 
 | Discount Segment | Total Shipments | Late Shipments | Late Delivery Rate |
 |---|---:|---:|---:|
-| Low Discount | 7,492 | 3,515 | 46.92% |
-| Medium Discount | 1,298 | 1,298 | 100.00% |
-| High Discount | 2,209 | 2,209 | 100.00% |
+| Low Discount (1–10) | 8,352 | 3,916 | 46.89% |
+| Above 10 (11–65) | 2,647 | 2,647 | 100.00% |
 
 **Insight:**
 
 A particularly unusual pattern was identified:
 
-- All shipments with discounts from 11 to 65 were late.
-- There were 2,647 shipments with discounts of 11 or above.
-- These shipments represented approximately 40.33% of all late shipments.
+- All 2,647 shipments with discounts above 10 were late.
+- These represented approximately 40.33% of all late shipments.
 - The 100% late-delivery pattern persisted across all three shipment modes.
 
 This finding requires validation before it can be treated as an operational relationship. It may reflect a data-generation rule or another underlying data issue.
@@ -558,17 +555,17 @@ ecommerce-shipping-delivery-analysis/
 ├── README.md
 │
 ├── SQL/
-│   ├── 01_data_cleaning.sql
-│   ├── 03_late_delivery_analysis1.sql
-│   └── 04_late_delivery_analysis2.sql
+│   ├── data_cleaning.sql
+│   ├── late_delivery_analysis1.sql
+│   └── late_delivery_analysis2.sql
 │
 ├── PowerBI/
 │   └── Ecommerce_Delivery_Dashboard.pbix
 │
 ├── Screenshots/
-│   ├── 01_Delivery_Performance_Overview.png
-│   ├── 02_Shipment&Product_Analysis.png
-│   └── 03_Customer&Operational_Insights.png
+│   ├── Delivery_Performance_Overview.png
+│   ├── Shipment&Product_Analysis.png
+│   └── Customer&Operational_Insights.png
 ```
 
 ## 14. How to Use This Project
